@@ -1,0 +1,1 @@
+SELECT product_id, stock_level FROM inventory;
